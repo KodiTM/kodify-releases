@@ -8,6 +8,13 @@ Open the file and press Install. It doesn't need administrator rights, and it ke
 
 Windows may show a blue "Windows protected your PC" notice, because the app isn't signed with a paid certificate. Choose **More info**, then **Run anyway**.
 
+<p align="center"><img src="images/aurora.jpg" width="820" alt="Player with lyrics lighting up word by word"></p>
+
+| | |
+|---|---|
+| ![Black Hole player look](images/black-hole.jpg) | ![Magazine cinema style](images/magazine.jpg) |
+| ![Lyric focus cinema style](images/lyric-focus.jpg) | ![Disc cinema style](images/disc.jpg) |
+
 - Lyrics that light up word by word, with translation and pronunciation
 - Full-screen cinema styles and player looks that take on the album's colours
 - Equaliser, effects and crossfade
